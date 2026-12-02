@@ -1,8 +1,9 @@
 # Nonogram Solver — make.fun nonogram-solver-01-run-20261202
 
-> ⚠️ **关键限制：本构建会话在开赛（2026-12-02 20:00 CST / 12:00 UTC）之前开始，按
-> thinking_in_window 规则不能直接用于提交。提交前须在开赛后另起新 session
-> 重建 / 重新打包本作品（代码可复用，但构建会话必须在窗口内）。**
+[![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![make.fun · nonogram-solver-01-run-20261202/xuldqi/nonogram-solver](https://make.fun/badge/nonogram-solver-01-run-20261202/xuldqi/nonogram-solver.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![make.fun · nonogram-solver-01-run-20261202/xuldqi/nonogram-solver rank](https://make.fun/badge/nonogram-solver-01-run-20261202/xuldqi/nonogram-solver/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![make.fun · nonogram-solver-01-run-20261202/xuldqi/nonogram-solver reward](https://make.fun/badge/nonogram-solver-01-run-20261202/xuldqi/nonogram-solver/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
 
 A nonogram solver written for the make.fun bounty
 [Build the best nonogram solver, 2 December 2026](https://make.fun/bounty/nonogram-solver-01-run-20261202)
